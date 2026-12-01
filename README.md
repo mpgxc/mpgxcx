@@ -12,13 +12,13 @@ I am passionate about exploring and advancing my expertise in serverless archite
 <!--START_SECTION:waka-->
 
 ```txt
-From: 23 November 2026 - To: 30 November 2026
+From: 24 November 2026 - To: 01 December 2026
 
-TypeScript    5 hrs 43 mins         ██████████▒░░░░░░░░░░░░░░   41.13 %
-Markdown      2 hrs 25 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.39 %
-Other         1 hr 49 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.08 %
-JSON          1 hr 9 mins           ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 %
-Text          55 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.64 %
+TypeScript    8 hrs 35 mins         ██████████▓░░░░░░░░░░░░░░   42.56 %
+Markdown      4 hrs 12 mins         █████▒░░░░░░░░░░░░░░░░░░░   20.86 %
+Other         2 hrs 25 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.00 %
+JSON          1 hr 13 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.05 %
+Text          1 hr 2 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.13 %
 ```
 
 <!--END_SECTION:waka-->
